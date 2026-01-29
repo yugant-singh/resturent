@@ -1,0 +1,26 @@
+.menu{
+    height: 100%;
+    width: 100%;
+    background-color: #222;
+
+
+    .menu-card{
+        height: 300px;
+        width: 400px;
+        background-color: #444;
+        margin-bottom: 10px;
+        border-radius: 10px;
+
+        .img{
+            height: 200px ;
+            width: 100%;
+
+
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+}
