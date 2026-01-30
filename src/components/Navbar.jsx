@@ -3,7 +3,7 @@ import {Link} from 'react-router-dom'
 const Navbar = () => {
   return (
     <div className='nav'>
-      <h1>this is navbar</h1>
+      <h4>Tasty Bites</h4>
       <div className="link">
         <Link to="/">Home</Link>
         <Link to="/menu">Menu</Link>

@@ -1,42 +1,18 @@
-import React from 'react'
-import menuData from '../data/menuData'
-import './menu.scss'
+import MenuCard from '../components/MenuCard';
+import {getAllItems} from '../data/menuData'
+import './menus.scss'
+
 const Menu = () => {
-
-  const Card = ({ name, id, category, price, rating, isVage, spiceLevel, image}) => {
-
-   
-    
-    
-    return(
-      
-    <div className="menu-card">
-
-<div className="img">
-  <img src={image} alt="" />
-</div>
-<h4>{name}</h4>
-<h4>{category}</h4>
-<h4>{price}</h4>
-<h4>{spiceLevel}</h4>
-<h4>{isVage?"Vagiterian":"Novagetrin"}</h4>
-<p>{rating}</p>
-
+  const allItems = getAllItems();
   
-    </div>
-
-    )
-  }
-
-  console.log(menuData);
-
-
+  
+  
   return (
-    <div className='menu'>
+    <div className='item-card'>
 
-      {menuData.map((menu,id) => {
-        return <Card  key={menu.id} {...menu}  />
-      })}
+     {allItems.map((item)=>{
+      return <MenuCard {...item} key={item.id} />
+     })}
 
     </div>
   )
